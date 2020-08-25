@@ -1,0 +1,4 @@
+-The date range of the poll or survey can be specified.
+-A choice on poll items can be added.
+-The results of the poll or survey can be checked.
+-During the polling period, choices can be edited and viewed.
