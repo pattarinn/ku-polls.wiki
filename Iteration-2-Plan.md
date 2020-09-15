@@ -16,4 +16,4 @@
 5. All code committed to Github on iteration2 branch and merged into master.
 
 ## Retrospective
-to be added
+-To be added.
