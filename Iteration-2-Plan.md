@@ -1,4 +1,4 @@
-## Iteration2 Plan
+## Iteration 2 Plan
 **Goal** : To improve the navigation, change poll index page layout, add ending date for voting on a particular poll, and edit configuration data for security.
 
 ## Features
