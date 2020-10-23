@@ -6,9 +6,9 @@
 2. Users who are not authenticated can see the poll index page and results.
 3. Users who logged in can resubmit the vote with different answer during the polling period.
 4. Add logging history for
-    - login, logout events
-    - failed to login events 
-    - vote a poll
+    - Login, logout events
+    - Failed to login events 
+    - Vote a poll
 
 
 
